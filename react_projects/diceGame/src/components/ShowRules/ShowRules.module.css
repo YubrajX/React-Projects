@@ -1,0 +1,16 @@
+.showing_rules{
+    margin-top: 40px;
+    background-color: #FBF1F1;
+    color: black;
+    padding: 20px;
+}
+
+.showing_rules ul {
+    list-style-type: none;
+    display: flex; 
+    flex-direction: column;
+    gap: 5px;
+    font-size: 16px;
+    font-weight: 500;
+
+}

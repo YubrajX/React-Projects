@@ -1,0 +1,21 @@
+.reset_btn{
+    background-color: white;
+    color: black;
+    padding: 10px 63px;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.show_rules{
+    background-color: black;
+    color: white;
+    padding: 10px 63px;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 5px;
+    cursor: pointer;
+    
+}

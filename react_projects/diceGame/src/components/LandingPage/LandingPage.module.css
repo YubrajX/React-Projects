@@ -1,0 +1,58 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.main_window{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main_container{
+    display: flex;
+    justify-content: center;
+    /* height: 100vh; */
+    align-items: center;
+    width: 1182px;
+    height: 522px;
+}
+
+
+
+.image_container, .image_container img{
+    width: 649px;
+    height: 522px;
+
+}
+
+
+
+.btn_ntext h1{
+    font-size: 96px;
+    font-weight: bold;
+    white-space: nowrap;
+    margin-bottom: 11px;
+}
+
+.btn_ntext button{
+    background-color: black;
+    color: white;
+    padding: 10px 79px;
+    border: 1px solid black;
+    border-radius: 5px;
+    white-space: nowrap;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    margin-left: 308px;
+    cursor: pointer;
+
+}
+
+.btn_ntext button:hover{
+    background-color: white;
+    color: black; 
+    
+}

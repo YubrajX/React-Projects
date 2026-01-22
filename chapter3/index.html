@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 3 | Pseudoclasses </title>
+    <style> 
+    button{
+        background-color: red; 
+        border-radius: 15px;
+        padding: 8px 15px;
+        margin: 5px;
+        color: white;
+        border: none;
+        font-size: large;
+
+    }
+
+    button:active{
+        background-color: green; 
+        ;
+    }
+
+    button:hover{
+        background-color: orange;
+        cursor:pointer; 
+        
+    }
+
+    input:focus{
+        outline: red 1px solid; 
+        border: red 2px solid;
+        offset: 2px
+        ;
+    }
+    .parent-box{
+        height: 200px; 
+        width: 100px;
+        background-color: green;
+    }
+
+    .box{
+        height: 50% ; 
+        width: 50%; 
+        background-color: aqua;
+    }
+</style>
+</head>
+<div class="parent-box">
+
+<div class="box"> 
+
+</div>
+</div>
+
+<div>
+    <input />
+
+    <button>
+        Click Me 
+    </button>
+    <button>
+        Click Me 
+    </button>
+</div>
+<body>
+    
+</body>
+</html>

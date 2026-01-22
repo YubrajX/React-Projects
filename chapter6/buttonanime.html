@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px; 
+            padding: 0; 
+            
+        }
+        @keyframes hoverbutton{
+            from{
+                transform: translate(0px);
+
+            }
+            to{
+                transform: translateY(-19px);
+
+            }
+
+        }
+
+    
+        .main-container{
+            display: flex;
+            height: 100vh;
+            justify-content: center;
+            align-items: center;
+        
+        }
+        .main-button{
+            background-color: #FDE407;
+            border: 1.5px solid black; 
+            border-radius: 100px;
+            color: black;
+            width: 267px; 
+            height: 77px;
+            padding: 20px 40px;
+            text-align: center;
+            font-size: 64px;
+
+
+        }
+
+        .main-button:hover{
+            animation: hoverbutton 0.5s ease-out ;
+            animation-fill-mode: forwards; /* Keeps the final state */
+
+        }
+
+        .bg-button{
+            background-color: rgb(6, 6, 6);
+            height: 116px;
+            width: 347px;
+            border-radius: 100px;
+            position: absolute;
+            z-index: -1;
+        }
+
+
+    </style>
+</head>
+<body>
+    
+
+    <div class="main-container">
+        <div class="main-button">BUTTON</div>
+        <div class="bg-button"> </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading Animation</title>
+    <style>
+
+        @keyframes red-circle-motion {
+            0%{
+                transform: translateY(0px);
+            }
+            20%{
+                 transform: translateY(-19px);
+            }
+            50%{
+                transform: translateY(-38px);
+            }
+
+            70%{
+                transform: translateY(-19px);
+            }
+            100%{
+                 transform: translateY(0px);
+            }
+           
+        }
+
+         @keyframes green-circle-motion {
+            0%{
+                transform: translateY(0px);
+            }
+            20%{
+                 transform: translateY(19px);
+            }
+            50%{
+                transform: translateY(38px);
+            }
+
+            70%{
+                transform: translateY(19px);
+            }
+            100%{
+                 transform: translateY(0px);
+            }
+           
+        } 
+
+
+        .main-container{
+            display: flex; 
+            height: 100vh; 
+            justify-content: center; 
+            align-items: center;
+            gap: 10px;
+            
+        }
+
+        .green-circle{
+            height: 50px; 
+            width: 50px; 
+            border-radius: 50%;
+            background-color: #05FF00;
+            animation: green-circle-motion 1s ease-in infinite;
+        }
+        
+        .red-circle{
+            height: 50px; 
+            width: 50px; 
+            border-radius: 50%;
+            background-color: #FF0000;
+            animation: red-circle-motion 1s ease-in infinite;
+
+
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="main-container"> 
+            
+    <div class="red-circle"></div>
+    <div class="green-circle"></div>
+    <div class="red-circle"></div>
+    <div class="green-circle"></div>
+    <div class="red-circle"></div>
+
+
+    </div>
+</body>
+</html>

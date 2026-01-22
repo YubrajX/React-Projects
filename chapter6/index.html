@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition</title>
+    <style>
+        .box{
+            display: grid;
+            place-items: center;
+            font-size: 50px;
+            height: 200px; 
+            width: 200px; 
+            background-color: aqua;
+
+            transition-property: height, width, background-color;
+            transition-duration: 0.3s;
+            transition-timing-function: ease-in;
+            
+        }
+
+        .box:hover{
+            font-size: 50px;
+            height: 300px; 
+            width: 300px;
+            background-color: green;
+
+            /* transition-property: height, width, background-color;
+            transition-duration: 0.3s;
+            transition-timing-function: ease-in;
+            transition-delay: 0.2s; 
+            # below is the short form 
+
+            or transition: all 0.3s ease-in-out is shortcut for every property 
+            */
+
+            transition: height 0.3s ease-in, width 0.3s ease-in, background-color 0.3s ease-in-out;
+        }
+
+
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="box"> BOX</div>
+
+    </div>
+
+</body>
+</html>

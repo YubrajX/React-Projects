@@ -1,0 +1,39 @@
+.dice_number_button{
+    height: 72px; 
+    width: 72px;
+    background-color: white;
+    border: 1px solid black;
+    text-align: center;
+    padding: 18px 31px;
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.dice_number_button:hover{
+    height: 72px; 
+    width: 72px;
+    color: white;
+    background-color: black;
+    border: 1px solid black;
+    text-align: center;
+    padding: 18px 31px;
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.selected_btn {
+    height: 72px; 
+    width: 72px;
+    color: white;
+    background-color: black;
+    border: 1px solid black;
+    text-align: center;
+    padding: 18px 31px;
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
